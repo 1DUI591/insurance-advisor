@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 320" role="img" aria-label="重疾保障插图">
+  <defs>
+    <linearGradient id="criticalBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0ca678"/>
+      <stop offset="1" stop-color="#63e6be"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="320" fill="url(#criticalBg)"/>
+  <circle cx="678" cy="40" r="152" fill="#ffffff" opacity="0.08"/>
+  <circle cx="96" cy="288" r="110" fill="#ffffff" opacity="0.06"/>
+  <circle cx="700" cy="270" r="36" fill="#ffffff" opacity="0.14"/>
+  <circle cx="88" cy="70" r="20" fill="#ffffff" opacity="0.16"/>
+  <g transform="translate(400 160)">
+    <circle r="94" fill="#ffffff" fill-opacity="0.12" stroke="#ffffff" stroke-opacity="0.65" stroke-width="3"/>
+    <polyline points="-66,4 -30,4 -14,-38 8,46 26,-6 66,-6"
+              fill="none" stroke="#ffffff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

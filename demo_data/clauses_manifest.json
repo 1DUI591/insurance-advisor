@@ -1,0 +1,38 @@
+[
+  {
+    "file": "康宁终身寿险_2024版.pdf",
+    "insurance_type": "life",
+    "product_name": "康宁终身寿险",
+    "clause_no": "KN-LIFE-2024-001",
+    "clause_version": "2024版",
+    "effective_date": "2024-06-01",
+    "is_active": true
+  },
+  {
+    "file": "安心重疾险_2024版.pdf",
+    "insurance_type": "critical",
+    "product_name": "安心重疾险",
+    "clause_no": "AX-CI-2024-002",
+    "clause_version": "2024版",
+    "effective_date": "2024-03-15",
+    "is_active": true
+  },
+  {
+    "file": "安康百万医疗险_2024版.pdf",
+    "insurance_type": "medical",
+    "product_name": "安康百万医疗险",
+    "clause_no": "AK-MED-2024-003",
+    "clause_version": "2024版",
+    "effective_date": "2024-01-01",
+    "is_active": true
+  },
+  {
+    "file": "无忧综合意外险_2024版.pdf",
+    "insurance_type": "accident",
+    "product_name": "无忧综合意外险",
+    "clause_no": "WY-ACC-2024-004",
+    "clause_version": "2024版",
+    "effective_date": "2024-05-20",
+    "is_active": true
+  }
+]
