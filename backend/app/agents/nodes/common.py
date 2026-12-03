@@ -246,6 +246,10 @@ def build_generate_node(
             except Exception:
                 logger.warning("外部工具加载失败", exc_info=True)
         answer = await _invoke_llm(llm, messages, tools)
+        if not docs:
+            # 本轮未附条款资料（纯产品信息/保费测算）：显式清空引用，
+            # 否则 Checkpointer 会沿用上一轮 sources，界面出现与本问无关的条款卡片。
+            return {"candidate_answer": answer, "sources": [], "retrieved_docs": []}
         return {"candidate_answer": answer}
 
     return generate_node

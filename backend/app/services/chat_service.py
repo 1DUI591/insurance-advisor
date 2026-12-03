@@ -93,6 +93,14 @@ async def stream_chat(
         "question": question,
         "session_id": actual_session_id,
         "slots": initial_slots,
+        # 每轮显式重置派生字段：Checkpointer 会跨轮保留 state，
+        # 若不清空，上一轮的 sources / final_answer 会污染本轮展示。
+        "sources": [],
+        "retrieved_docs": [],
+        "tool_results": {},
+        "candidate_answer": "",
+        "final_answer": "",
+        "compliance_result": {},
     }
 
     sanitizer = StreamingComplianceFilter()
