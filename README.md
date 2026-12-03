@@ -77,7 +77,12 @@ Router → Service → Repository → Models（+ 依赖注入）
 
 ### 多 Agent 执行流
 
-```mermaid
+![多 Agent 执行流](docs/screenshots/agent-flow.png)
+
+<details>
+<summary>流程图源码（Mermaid）</summary>
+
+```
 flowchart TD
     Q([用户提问]) --> P["预处理<br/>意图识别 · 槽位抽取 · 查询改写 · needs_clause"]
     P --> A1["条款查询子图"]
@@ -96,6 +101,8 @@ flowchart TD
     S --> OUT([流式输出 + 条款来源])
     BLK --> OUT
 ```
+
+</details>
 
 五个子图共用同一套检索骨架（Milvus 稠密 + BM25 稀疏 → RRF → BGE-Reranker → 相关性判定 → 父块还原），差异在系统提示词与工具集：`product_advice` 额外挂载保费测算工具，且 `needs_clause` 为假时跳过检索。子图内部节点不向顶层暴露，因此界面上的「思考步骤」只显示子图级别的分派结果。
 
